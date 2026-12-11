@@ -103,6 +103,8 @@ By combining Python, SQL, and Power BI, this project transforms retail sales dat
 
 ---
 
+**Author:** Jayashree Das
+
 **Project Category:** Data Analytics | Business Intelligence
 
 **Technologies:** Python | SQL | Power BI
