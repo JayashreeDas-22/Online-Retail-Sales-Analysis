@@ -83,7 +83,7 @@ Developed an interactive Online Retail Sales Dashboard to monitor business perfo
 
 ## 📊 Dashboard Preview
 
-dashboard-preview.webp
+dashboard-preview.webp.png
 
 ## 💼 Business Objectives
 
